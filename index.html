@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Media in Webpage</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+      }
+      h2 {
+        color: #007bff;
+      }
+      video,
+      audio {
+        display: block;
+        margin-top: 10px;
+      }
+      img {
+        max-width: 300px;
+        height: auto;
+        margin-top: 10px;
+        border: 2px solid #ccc;
+      }
+      iframe {
+        margin-top: 10px;
+        border: none;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Different Forms of Media</h1>
+
+    <!-- Image -->
+    <section>
+      <h2>Image</h2>
+      <p>This is an image of nature:</p>
+      <img src="2 landscape.jpeg" alt="Nature Image" />
+    </section>
+
+    <!-- Audio -->
+    <section>
+      <h2>Audio</h2>
+      <p>Click play to listen to the audio:</p>
+      <audio controls>
+        <source src="Forever ever - Patrick Patrikios.mp3" type="audio/mpeg" />
+        Your browser does not support the audio element.
+      </audio>
+    </section>
+
+    <!-- Video -->
+    <section>
+      <h2>Video</h2>
+      <p>Watch this short video:</p>
+      <video controls width="320">
+        <source
+          src="Official Trailer   One-Punch Man Season 3   VIZ.mp4"
+          type="video/mp4"
+        />
+        Your browser does not support the video tag.
+      </video>
+    </section>
+
+    <!-- YouTube Embed -->
+    <section>
+      <h2>Embedded YouTube Video</h2>
+      <p>This is a YouTube video embedded into the page:</p>
+      <iframe
+        width="560"
+        height="315"
+        src="https://www.youtube.com/embed/6ktny7tGepA"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen
+      >
+      </iframe>
+    </section>
+  </body>
+</html>
